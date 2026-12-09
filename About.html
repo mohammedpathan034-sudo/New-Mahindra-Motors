@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <style>
+
+        
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Lato', sans-serif;
+    background: #080808;
+    color: white;
+}
+
+/* ABOUT SECTION */
+
+.about-section {
+    width: 100%;
+    min-height: 400px;
+    padding: 80px 10%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, #111, #080808);
+}
+
+.about-section p {
+    max-width: 950px;
+    color: #ccc;
+    font-size: 18px;
+    line-height: 2;
+    text-align: center;
+}
+
+.about-section span {
+    display: inline-block;
+    color: #e31e24;
+    font-size: 30px;
+    font-weight: bold;
+    margin-bottom: 20px;
+}
+
+.about-section p span:last-child {
+    color: white;
+    font-size: 23px;
+    margin-top: 20px;
+    font-style: italic;
+}
+
+/* MAIN FOOTER */
+
+.main-footer {
+    width: 100%;
+    background: #111;
+    border-top: 2px solid #e31e24;
+}
+
+/* CONTACT DETAILS */
+
+.footer {
+    width: 100%;
+    padding: 45px 10%;
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+}
+
+.footer h4 {
+    color: white;
+    font-size: 25px;
+    margin-bottom: 10px;
+    position: relative;
+}
+
+.footer h4::after {
+    content: "";
+    display: block;
+    width: 45px;
+    height: 3px;
+    background: #e31e24;
+    margin-top: 10px;
+}
+
+.footer p {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #ccc;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+.footer p i {
+    color: #e31e24;
+    font-size: 19px;
+    min-width: 22px;
+    margin-top: 3px;
+}
+
+.footer p span {
+    color: white;
+    font-weight: bold;
+}
+
+/* FOOTER BOTTOM */
+
+.footer-bottom {
+    width: 100%;
+    padding: 20px 15px;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.footer-bottom p {
+    color: #999;
+    font-size: 14px;
+}
+
+/* TABLET */
+
+@media (max-width: 768px) {
+
+    .about-section {
+        padding: 60px 6%;
+    }
+
+    .about-section p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .about-section span {
+        font-size: 25px;
+    }
+
+    .footer {
+        padding: 35px 6%;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+
+    .about-section {
+        min-height: auto;
+        padding: 45px 20px;
+    }
+
+    .about-section p {
+        font-size: 14px;
+        text-align: left;
+        line-height: 1.9;
+    }
+
+    .about-section span {
+        font-size: 23px;
+        line-height: 1.4;
+        margin-bottom: 15px;
+    }
+
+    .about-section p span:last-child {
+        font-size: 19px;
+        margin-top: 15px;
+    }
+
+    .footer {
+        padding: 30px 20px;
+        gap: 17px;
+    }
+
+    .footer h4 {
+        font-size: 22px;
+    }
+
+    .footer p {
+        font-size: 13px;
+        gap: 10px;
+    }
+
+    .footer p i {
+        font-size: 17px;
+    }
+
+    .footer-bottom {
+        padding: 18px 10px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+}
+    </style>
+
+    <title> About Us </title>
+
+</head>
+
+<body>
+
+    <div class="about-section">
+
+        <p> <span> About New Mahindra Motors </span> <br>
+
+        Welcome to New Mahindra Motors, your trusted destination for Mahindra vehicle servicing and <br>
+
+        With 20 years of excellence, we are committed to providing reliable vehicle maintenance, expert repairs and quality service. Our experienced mechanics use their knowledge and skills to ensure every vehicle receives the best care <br>
+
+        We believe in quality workmanship, affordable pricing and complete customer satisfaction. <br>
+
+        <span> Your Vehicle, Our Responsibility! </span> </p>
+
+    </div>
+
+    <footer class="main-footer">
+
+    <div class="footer">
+
+        <h4> Contacts </h4>
+
+        <p> <i class="fa-solid fa-user-tie"></i> <span> Prop</span> Ahemad Pathan &nbsp; & &nbsp; Dinesh Sirsat </p>
+        <p> <i class="fa-solid fa-phone"></i> <span> Mob</span> 9923893396 &nbsp;|&nbsp; 9850459307 </p>
+        <p> <i class="fa-solid fa-location-dot"></i> <span> Add </span> No.5, Indrani Tower, Ring Road, Chowk, near R.K Motors, Moje, Khadgaon, Latur, Maharashtra 413531</p>
+        <p> <i class="fa-solid fa-clock"></i> <span> Mon - Sat </span> 9 AM - 7 PM </p>
+
+    </div>
+
+    <div class="footer-bottom">
+
+    <p> © 2026 New Mahindra Motors. All Rights Reserved. </p>
+
+    </div>
+
+</footer>
+
+</body>
+
+</html>

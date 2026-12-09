@@ -1,0 +1,256 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <title> Contact Us </title>
+
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    font-family: 'Lato', sans-serif;
+    color: white;
+}
+
+/* MAIN CONTACT CARD */
+
+.contact-card {
+    width: 90%;
+    max-width: 1200px;
+    margin: 60px auto;
+    background: #151515;
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    border-radius: 15px;
+    overflow: hidden;
+    border: 1px solid #333;
+    box-shadow: 0 5px 25px rgba(0,0,0,0.4);
+}
+
+/* LEFT MAP */
+
+.left-card {
+    width: 100%;
+    min-height: 500px;
+}
+
+.left-card iframe {
+    width: 100%;
+    height: 100%;
+    min-height: 500px;
+    display: block;
+    border: none;
+}
+
+/* RIGHT CONTACT */
+
+.right-card {
+    padding: 45px 35px;
+}
+
+.right-card h2 {
+    color: white;
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 12px;
+}
+
+.right-card h2::after {
+    content: "";
+    display: block;
+    width: 60px;
+    height: 4px;
+    background: #e31e24;
+    margin-top: 12px;
+    border-radius: 5px;
+}
+
+.right-card > span {
+    color: #aaa;
+    font-size: 16px;
+}
+
+/* CONTACT CONTENTS */
+
+.contents {
+    margin-top: 35px;
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+}
+
+.contents p,
+.contents a {
+    display: flex;
+    align-items: flex-start;
+    gap: 13px;
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.7;
+    text-decoration: none;
+}
+
+.contents i {
+    color: #e31e24;
+    font-size: 19px;
+    min-width: 22px;
+    margin-top: 3px;
+}
+
+.contents span {
+    color: white;
+    font-weight: bold;
+}
+
+.contents a:hover {
+    color: #e31e24;
+}
+
+/* FOOTER */
+
+footer {
+    grid-column: 1 / -1;
+    width: 100%;
+    background: #080808;
+}
+
+.footer-bottom {
+    padding: 20px;
+    text-align: center;
+    border-top: 1px solid #333;
+}
+
+.footer-bottom p {
+    color: #999;
+    font-size: 14px;
+}
+
+/* TABLET */
+
+@media (max-width: 900px) {
+
+    .contact-card {
+        width: 92%;
+    }
+
+    .right-card {
+        padding: 35px 25px;
+    }
+
+    .right-card h2 {
+        font-size: 27px;
+    }
+
+}
+
+/* MOBILE */
+
+@media (max-width: 650px) {
+
+    .contact-card {
+        width: 92%;
+        margin: 30px auto;
+        grid-template-columns: 1fr;
+    }
+
+    .left-card {
+        min-height: 300px;
+    }
+
+    .left-card iframe {
+        min-height: 300px;
+        height: 300px;
+    }
+
+    .right-card {
+        padding: 30px 22px;
+    }
+
+    .right-card h2 {
+        font-size: 26px;
+    }
+
+    .contents {
+        margin-top: 25px;
+        gap: 20px;
+    }
+
+    .contents p,
+    .contents a {
+        font-size: 14px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="contact-card">
+
+        <div class="left-card">
+
+            <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3785.780972102401!2d76.53940617495996!3d18.402816982668142!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x3bcf815be9130f47%3A0x1ffee9299c361303!2sMassey%20Ferguson%20-%20R.K%20Motors!5e0!3m2!1sen!2sin!4v1796802696221!5m2!1sen!2sin" width="600" height="450" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
+
+        </div>
+
+        <div class="right-card">
+
+            <h2> CONTACT US </h2>
+            <span> How we can help you? </span>
+
+            <div class="contents">
+
+                <p> <i class="fa-solid fa-user-tie"></i> <span> Prop</span> Ahemad Pathan &nbsp; & &nbsp; Dinesh Sirsat </p>
+
+                <a href="tel:+919923893396"> <i class="fa-solid fa-phone"></i> <span> Mob </span> 9923893396 </a>
+
+                <a href="tel:+919850459307"> <i class="fa-solid fa-phone"></i> <span> Mob </span> 9850459307 </a>
+
+                <p> <i class="fa-solid fa-location-dot"></i> <span> Add </span> No.5, Indrani Tower, Ring Road, Chowk, near R.K Motors, Moje, Khadgaon, Latur, Maharashtra 413531</p>
+
+                <p> <i class="fa-solid fa-clock"></i> <span> Mon - Sat </span> 9 AM - 7 PM </p>
+
+            </div>
+
+        </div>
+
+        <footer>
+
+            <div class="footer-bottom">
+
+    <p> © 2026 New Mahindra Motors. All Rights Reserved. </p>
+
+    </div>
+
+        </footer>
+
+    </div>
+    
+</body>
+
+</html>

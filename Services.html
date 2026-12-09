@@ -1,0 +1,444 @@
+<!DOCTYPE html>
+
+<html lang="en">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Lato:wght@400;700&display=swap" rel="stylesheet">
+
+    <title> Services </title>
+
+    <style>
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background: #080808;
+    font-family: "Lato", sans-serif;
+}
+
+/* SERVICES SECTION */
+
+.services-section {
+    width: 100%;
+    padding: 60px 8%;
+    background: #080808;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.services-section h3 {
+    grid-column: 1 / -1;
+    color: white;
+    text-align: center;
+    font-size: 32px;
+    letter-spacing: 2px;
+    margin-bottom: 20px;
+}
+
+.services-section h3::after {
+    content: "";
+    display: block;
+    width: 65px;
+    height: 4px;
+    background: #e31e24;
+    margin: 12px auto;
+    border-radius: 5px;
+}
+
+/* SERVICE CARDS */
+
+.services-content {
+    min-height: 180px;
+    background: #151515;
+    border: 1px solid #303030;
+    border-radius: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 18px;
+    padding: 25px 15px;
+    text-align: center;
+    transition: 0.3s ease;
+}
+
+.services-content i {
+    color: #e31e24;
+    font-size: 42px;
+}
+
+.services-content p {
+    color: white;
+    font-size: 17px;
+    font-weight: 600;
+    line-height: 1.5;
+}
+
+.services-content:hover {
+    transform: translateY(-8px);
+    border-color: #e31e24;
+    box-shadow: 0 8px 25px rgba(227, 30, 36, 0.2);
+    background: #1d1d1d;
+}
+
+.services-content:hover i {
+    transform: scale(1.15);
+    transition: 0.3s;
+}
+
+/* ONLINE BOOKING */
+
+.online-booking {
+    width: 100%;
+    padding: 40px 20px;
+    background: #171717;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 25px;
+    flex-wrap: wrap;
+    border-top: 1px solid #333;
+    border-bottom: 1px solid #333;
+}
+
+.online-booking span {
+    color: white;
+    font-size: 24px;
+    font-weight: bold;
+}
+
+.contact-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    background: #e31e24;
+    color: white;
+    padding: 14px 25px;
+    border-radius: 6px;
+    text-decoration: none;
+    font-size: 16px;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background: white;
+    color: #e31e24;
+    transform: scale(1.05);
+}
+
+.main-footer {
+    width: 100%;
+    background: #080808;
+    color: white;
+    border-top: 2px solid #e31e24;
+    padding-top: 30px;
+}
+
+.footer {
+    width: 90%;
+    margin: auto;
+    padding: 15px 0 30px;
+}
+
+.footer h4 {
+    color: #e31e24;
+    font-size: 23px;
+    margin-bottom: 22px;
+    border-bottom: 1px solid #333;
+    padding-bottom: 12px;
+}
+
+.footer p {
+    display: flex;
+    align-items: flex-start;
+    gap: 12px;
+    color: #ccc;
+    font-size: 15px;
+    line-height: 1.8;
+    margin: 15px 0;
+}
+
+.footer p i {
+    color: #e31e24;
+    font-size: 18px;
+    margin-top: 4px;
+    min-width: 20px;
+}
+
+.footer p span {
+    color: white;
+    font-weight: bold;
+    min-width: 65px;
+}
+
+.footer-bottom {
+    background: #151515;
+    text-align: center;
+    padding: 16px 10px;
+    border-top: 1px solid #333;
+}
+
+.footer-bottom p {
+    color: #aaa;
+    font-size: 13px;
+    margin: 0;
+}
+
+/* Mobile Responsive */
+
+@media(max-width: 600px) {
+
+    .footer {
+        width: 90%;
+        padding: 10px 0 25px;
+    }
+
+    .footer h4 {
+        font-size: 20px;
+    }
+
+    .footer p {
+        font-size: 12.5px;
+        gap: 9px;
+        line-height: 1.7;
+    }
+
+    .footer p i {
+        font-size: 16px;
+    }
+
+    .footer p span {
+        min-width: 55px;
+    }
+
+    .footer-bottom p {
+        font-size: 11px;
+    }
+}
+
+@media (max-width: 900px) {
+    .services-section {
+        grid-template-columns: repeat(2, 1fr);
+        padding: 50px 5%;
+    }
+}
+
+/* MOBILE */
+
+@media (max-width: 550px) {
+    .services-section {
+        grid-template-columns: repeat(2, 1fr);
+        gap: 12px;
+        padding: 40px 15px;
+    }
+
+    .services-section h3 {
+        font-size: 26px;
+        margin-bottom: 15px;
+    }
+
+    .services-content {
+        min-height: 145px;
+        padding: 15px 8px;
+        gap: 13px;
+    }
+
+    .services-content i {
+        font-size: 32px;
+    }
+
+    .services-content p {
+        font-size: 13px;
+    }
+
+    .online-booking {
+        flex-direction: column;
+        gap: 18px;
+        padding: 30px 15px;
+    }
+
+    .online-booking span {
+        font-size: 20px;
+    }
+
+    .contact-btn {
+        padding: 12px 22px;
+        font-size: 14px;
+    }
+
+    .footer-bottom p {
+        font-size: 12px;
+    }
+}
+
+#topBtn {
+    position: fixed;
+    bottom: 25px;
+    right: 25px;
+    width: 50px;
+    height: 50px;
+    background: #e31e24;
+    color: white;
+    border: none;
+    border-radius: 50%;
+    font-size: 22px;
+    cursor: pointer;
+    display: none;
+    z-index: 999;
+    transition: 0.3s;
+}
+
+#topBtn:hover {
+    background: white;
+    color: #e31e24;
+    transform: translateY(-5px);
+}
+
+@media(max-width: 550px) {
+    #topBtn {
+        width: 40px;
+        height: 40px;
+        font-size: 18px;
+        bottom: 15px;
+        right: 15px;
+    }
+}
+
+    </style>
+
+</head>
+
+<body>
+
+    <div class="services-section">
+
+        <h3> SERVICES </h3>
+
+        <div class="services-content">
+
+            <i class="fa-solid fa-gears"></i> <p> Engine Repair & Maintenance </p>
+
+        </div>
+
+        <div class="services-content">
+
+             <i class="fa-solid fa-car-burst"></i> <p> Brake Repair & Replacement </p>
+
+        </div>
+
+        <div class="services-content">
+
+            <i class="fa-solid fa-screwdriver-wrench"></i> <p>Clutch & Gearbox Repair</p>
+
+        </div>
+
+        <div class="services-content">
+
+             <i class="fa-solid fa-car-side"></i> <p> Suspension & Steering Repair </p>
+
+        </div>
+
+        <div class="services-content">
+
+            <i class="fa-solid fa-oil-can"></i> <p> Oil Changing & Filter Replacement </p>
+
+        </div>
+
+        <div class="services-content">
+
+             <i class="fa-solid fa-laptop-medical"></i> <p> Computerized Checking </p>
+
+        </div>
+
+    </div>
+
+    <div class="online-booking">
+
+        <span> Book Your Service Today! </span>
+
+        <a href="tel:+919923893396" class="contact-btn">
+
+        <i class="fa-solid fa-phone"></i>  &nbsp; Contact Us
+
+        </a>
+
+    </div>
+
+   <footer class="main-footer">
+
+    <div class="footer">
+
+        <h4> Contacts </h4>
+
+        <p> <i class="fa-solid fa-user-tie"></i> <span> Prop</span> Ahemad Pathan &nbsp; & &nbsp; Dinesh Sirsat </p>
+        
+        <p> <i class="fa-solid fa-phone"></i> <span> Mob </span> 9923893396 </p>
+
+        <p> <i class="fa-solid fa-phone"></i> <span> Mob </span> 9850459307 </p>
+
+        <p> <i class="fa-solid fa-location-dot"></i> <span> Add </span> No.5, Indrani Tower, Ring Road, Chowk, near R.K Motors, Moje, Khadgaon, Latur, Maharashtra 413531</p>
+        <p> <i class="fa-solid fa-clock"></i> <span> Mon - Sat </span> 9 AM - 7 PM </p>
+
+    </div>
+
+    <div class="footer-bottom">
+
+    <p> © 2026 New Mahindra Motors. All Rights Reserved. </p>
+
+    </div>
+
+    <button id="topBtn">
+
+    <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <script>
+
+        // Back To Top Button
+
+let topBtn = document.getElementById("topBtn");
+
+// Show / Hide Button
+
+window.addEventListener("scroll", function () {
+
+    if (window.scrollY > 200) {
+        topBtn.style.display = "block";
+    } else {
+        topBtn.style.display = "none";
+    }
+
+});
+
+// Smooth Scroll To Top
+
+topBtn.addEventListener("click", function () {
+
+    window.scrollTo({
+        top: 0,
+        behavior: "smooth"
+    });
+
+});
+
+    </script>
+    
+</body>
+
+</html>
